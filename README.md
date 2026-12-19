@@ -18,16 +18,6 @@
 ![Surge](https://img.shields.io/badge/Surge-2C2C2E?style=flat-square&logo=apple&logoColor=white)
 ![Loon](https://img.shields.io/badge/Loon-2C2C2E?style=flat-square&logo=apple&logoColor=white)
 
-</div>
-
-### 🍊 正在折腾
-
-- **[应用源 AppHub](https://github.com/Telecom-Ltd/apphub-ipa-source)** — iOS IPA 订阅源网站 + 原生 App「源集」，站点：[ipa.vrrc.ccwu.cc](https://ipa.vrrc.ccwu.cc)
-- **[Just-play](https://github.com/Telecom-Ltd/Just-play)** — Surge / Loon 模块、规则与 Telegram bot 合集
-- **[XToBlink](https://github.com/Telecom-Ltd/XToBlink)** — 点击 X 链接自动跳转到 Blink 打开
-
-<div align="center">
-
 有意思的想法或 Issue 欢迎来聊，看到都会认真回 ✨
 
 </div>
